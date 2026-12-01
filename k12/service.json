@@ -45,5 +45,6 @@
         "min_rows": 1
       }
     }
-  }
+  },
+  "migrations": "k12/migrations"
 }
